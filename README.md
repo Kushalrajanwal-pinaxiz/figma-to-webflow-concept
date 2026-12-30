@@ -1,5 +1,7 @@
 # Emberfold Coffee: Figma to Webflow (concept project)
 
+**[Watch the demo video](https://youtu.be/ixOhQeB8Ggc)**
+
 A two-page brand site for an invented coffee company, designed in Figma and built in Webflow.
 
 Live: https://emberfold-coffee.webflow.io/
