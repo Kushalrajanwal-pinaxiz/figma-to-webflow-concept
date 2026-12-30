@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plans | Emberfold Coffee</title>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="nav"><div class="wrap"><a class="logo" href="index.html"><i></i>Emberfold</a><a class="link" href="index.html#coffees">Coffees</a><a class="link" href="index.html#how">How it works</a><a class="link" href="index.html#questions">Questions</a><a class="btn" href="subscribe.html">Subscribe</a></div></div>
+<main>
+
+<div class="wrap intro"><p class="eyebrow">Plans</p><h1>Pick your rhythm.</h1><p class="lead">Every plan is roasted to order. Pause or cancel any time.</p></div>
+<section class="plans"><div class="wrap"><div class="grid">
+<article class="plan"><h3>One bag</h3><p class="price"><b>$14</b> a month</p><ul><li>250 g, once a month</li><li>Any of the three coffees</li><li>Whole beans or ground</li></ul><a class="btn ghost" href="#signup" data-plan="One bag">Choose one bag</a></article>
+<article class="plan best"><span class="badge">Recommended</span><h3>Two bags</h3><p class="price"><b>$26</b> a month</p><ul><li>250 g, every two weeks</li><li>Mix your coffees</li><li>Whole beans or ground</li></ul><a class="btn" href="#signup" data-plan="Two bags">Choose two bags</a></article>
+<article class="plan"><h3>Office</h3><p class="price"><b>$48</b> a month</p><ul><li>1 kg, once a month</li><li>Mix your coffees</li><li>Ground for your machine</li></ul><a class="btn ghost" href="#signup" data-plan="Office">Choose office</a></article>
+</div></div></section>
+<div class="wrap" id="signup" style="scroll-margin-top:92px"><form class="signup"><h2>Join the list</h2>
+<fieldset><legend>Plan</legend><div class="chips"><label><input type="radio" name="plan" value="One bag" checked><span>One bag</span></label><label><input type="radio" name="plan" value="Two bags"><span>Two bags</span></label><label><input type="radio" name="plan" value="Office"><span>Office</span></label></div></fieldset>
+<fieldset><legend>First coffee</legend><div class="chips"><label><input type="radio" name="coffee" value="Morning Tide" checked><span>Morning Tide</span></label><label><input type="radio" name="coffee" value="Quiet Harbor"><span>Quiet Harbor</span></label><label><input type="radio" name="coffee" value="High Meadow"><span>High Meadow</span></label></div></fieldset>
+<label class="field" for="email">Email</label><div class="row"><input id="email" type="email" required placeholder="you@example.com"><button class="btn">Join</button></div>
+<output aria-live="polite"></output></form></div>
+<script>
+for (const a of document.querySelectorAll('[data-plan]')) a.addEventListener('click', () => document.querySelector(`input[value="${a.dataset.plan}"]`).checked = true);
+document.querySelector('form').addEventListener('submit', e => { e.preventDefault(); e.target.querySelector('output').textContent = "Sign-ups open soon. Your email has not been saved."; });
+</script>
+</main>
+<footer><div class="wrap"><a class="logo" href="index.html" style="margin:0"><i></i>Emberfold</a><span>Small-batch coffee, roasted to order.</span><span>&copy; 2026 Emberfold Coffee</span></div></footer>
+</body>
+</html>
